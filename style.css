@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #f0f0f0;
+    padding: 20px;
+    margin: 0;
+    touch-action: manipulation;
+}
+
+.calculator-box {
+    width: 100%;
+    max-width: 380px;
+    border: 2px solid #000;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.header {
+    background-color: #ffb300; /* Orange Header */
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #000;
+}
+
+.input-area {
+    background-color: #90ee90; /* Light Green Area */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: 2px solid #000;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    border-bottom: 2px solid #000;
+    padding: 10px;
+    font-size: 14px;
+}
+
+td {
+    text-align: center;
+    padding: 12px 2px;
+    color: blue; /* Blue Table Text */
+    font-weight: bold;
+    border-bottom: 1px solid #eee;
+}
+
+.check-box {
+    width: 22px;
+    height: 22px;
+    border: 2px solid #000;
+    margin: 0 auto;
+    cursor: pointer;
+    background: white;
+    position: relative;
+}
+
+tr.checked-row .check-box::after {
+    content: '✔';
+    color: green;
+    font-size: 18px;
+    position: absolute;
+    top: -2px;
+    left: 2px;
+}
+
+.del-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.grand-total-row td {
+    border-top: 2px solid #000;
+    padding: 20px 5px;
+}
+
+.cancel-btn {
+    background: red;
+    color: white;
+    padding: 8px 25px;
+    border: 2px solid #000;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Quantity × Rate Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator-box">
+    <div class="header">Group Rate Calculator</div>
+    
+    <div class="input-area">
+      <input type="number" id="qty" placeholder="Quantity" inputmode="decimal" autocomplete="off" autofocus>
+      <input type="number" id="rate" placeholder="Rate" inputmode="decimal" autocomplete="off">
+      
+      <div style="text-align: center; margin-top: 5px;">
+        <button class="cancel-btn" onclick="clearAll()">Clear All</button>
+      </div>
+    </div>
+
+    <table id="calcTable">
+      <thead>
+        <tr>
+          <th>Qty</th>
+          <th>Rate</th>
+          <th>Total</th>
+          <th>Check</th>
+          <th>Del</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+      <tfoot>
+        <tr class="grand-total-row">
+          <td id="totalQty" style="color: orange; font-size: 1.5rem;">0</td>
+          <td style="color: orange; font-size: 1.2rem;">Total</td>
+          <td id="totalAmt" colspan="3" style="color: orange; font-size: 1.5rem;">0.00</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
